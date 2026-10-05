@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "name": "apmzoom-dongdaemun",
+  "displayName": "apMZoomAI 东大门批发货源",
+  "version": "1.0.0",
+  "description": "首尔东大门批发服装市场的只读查询：按关键词搜档口上的批发货（带图片、品类、档口所在楼 / 楼层 / 档口号），看最近上新，按楼栋和楼层找档口，列出各批发楼。结果附 apMZoomAI 页面，不含价格和商家联系方式，无需登录和密钥。Read-only search of Dongdaemun (Seoul) wholesale fashion: items, new arrivals and stalls by building and floor, with apMZoomAI links.",
+  "author": "apM Hwashin Co., Ltd.",
+  "homepage": "https://www.apmzoom.com",
+  "icon": "assets/logo.png",
+  "category": "Productivity",
+  "exampleQueries": [
+    "帮我找东大门最近 24 小时上新的针织开衫",
+    "找一下 apM 大楼 2 楼卖连衣裙的档口",
+    "Find linen dresses from Dongdaemun wholesale stalls"
+  ],
+  "apps": [],
+  "mcpServers": ["apmzoom.mcp.json"],
+  "skills": ["skills/dongdaemun-sourcing/SKILL.md"]
+}

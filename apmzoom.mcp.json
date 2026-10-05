@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "mcpServers": {
+    "apmzoom-dongdaemun": {
+      "type": "streamable-http",
+      "url": "https://www.apmzoom.com/mcp",
+      "description": "apMZoomAI 东大门批发货源：搜商品、看上新、找档口、列批发楼（只读，无需授权）",
+      "timeout": 30000
+    }
+  }
+}

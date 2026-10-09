@@ -1,0 +1,14 @@
+{
+  "name": "apmzoom-dongdaemun",
+  "version": "1.0.0",
+  "description": "Search Dongdaemun (Seoul) wholesale fashion with apMZoomAI: items by keyword, new arrivals, and stalls by building and floor, with links back to apMZoomAI. Read-only public MCP server; no sign-in, no API key, no prices or contact details.",
+  "interface": {
+    "displayName": "apMZoomAI · Dongdaemun wholesale",
+    "shortDescription": "Find Dongdaemun wholesale fashion items and stalls"
+  },
+  "mcpServers": {
+    "apmzoom-dongdaemun": {
+      "url": "https://www.apmzoom.com/mcp"
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # apMZoomAI · Dongdaemun wholesale — Claude plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-apmleokeo-gif-apmzoom-mcp-3900957b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-apmleokeo-gif-apmzoom-mcp-3900957b)
+
 This plugin connects Claude to the apMZoomAI MCP server (`https://www.apmzoom.com/mcp`) and adds the
 `dongdaemun-sourcing` skill. Together they let Claude search wholesale fashion items listed by stalls in the
 Dongdaemun market in Seoul, show new arrivals, find stalls by building, floor and stall number, and link buyers

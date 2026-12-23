@@ -1,5 +1,7 @@
 # apMZoomAI · Dongdaemun wholesale (MCP server, Agent Skill, Claude plugin)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-apmleokeo-gif-apmzoom-mcp-3900957b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-apmleokeo-gif-apmzoom-mcp-3900957b)
+
 Search the Dongdaemun wholesale fashion market in Seoul from any AI assistant that speaks the
 [Model Context Protocol](https://modelcontextprotocol.io). Find items, see new arrivals, locate stalls by
 building, floor and stall number, and open each item or stall on [apMZoomAI](https://www.apmzoom.com).
